@@ -2,7 +2,6 @@ import React, { useState, useEffect } from 'react';
 import { Link as ReactScroll } from 'react-scroll';
 import Burger from '../Burger';
 import Image from 'next/image';
-import Link from 'next/link';
 
 function Menu() {
   const [navbar, setNavbar] = useState(false);
@@ -113,11 +112,13 @@ const MenuNav = () => {
         <MenuItem>Contato</MenuItem>
       </ReactScroll>
 
-      <Link href='/blog'>
-        <a target='_blank'>
-          <MenuItem>Blog</MenuItem>
-        </a>
-      </Link>
+      <a
+        href='http://45.171.150.80:3100'
+        target='_blank'
+        rel='noopener noreferrer'
+      >
+        <MenuItem>Blog</MenuItem>
+      </a>
     </div>
   );
 };

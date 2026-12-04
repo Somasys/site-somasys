@@ -1,7 +1,6 @@
 import { Transition } from '@headlessui/react';
 import { Link as ReactScroll } from 'react-scroll';
 import React, { useState } from 'react';
-import Link from 'next/link'
 import { IconeAberto, IconeFechado } from '../Icones';
 
 const Burger = () => {
@@ -76,11 +75,13 @@ const BuguerLink = ({ onClick }) => {
         <BurguerItem>Contato</BurguerItem>
       </ReactScroll>
 
-      <Link href='/blog'>
-        <a target='_blank'>
-          <BurguerItem>Blog</BurguerItem>
-        </a>
-      </Link>
+      <a
+        href='http://45.171.150.80:3100'
+        target='_blank'
+        rel='noopener noreferrer'
+      >
+        <BurguerItem>Blog</BurguerItem>
+      </a>
     </div>
   )
 }
